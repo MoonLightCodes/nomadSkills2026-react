@@ -21,7 +21,7 @@ const App = () => {
   console.log("submitted");
   return (
     <>
-      <form onSubmit={submitCall} className="border h-screen">
+      <form onSubmit={submitCall} className="border">
         {keys.map((key) => {
           return (
             <>
