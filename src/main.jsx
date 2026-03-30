@@ -7,6 +7,7 @@ import TopicUseEffect from "./useEffect/TopicUseEffect.jsx";
 import SunAi from "./geminaiChatbot/SunAi.jsx";
 import TopicUseRef from "./useRef/TopicUseRef.jsx";
 import Context from "./Context APi/Context.jsx";
+import UseReducer from "./use Reducer/UseReducer.jsx";
 
 createRoot(document.getElementById("root")).render(
   <>
@@ -16,5 +17,6 @@ createRoot(document.getElementById("root")).render(
     {/* <SunAi/> */}
     {/* <TopicUseRef/> */}
     <Context/>
+    {/* <UseReducer/> */}
   </>,
 );
